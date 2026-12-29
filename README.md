@@ -83,6 +83,10 @@ and [French proposal](PROJECT_PROPOSAL.fr.md).
 **Seeking feedback, collaborators for review, and reality checks—not announcing a launch.**
 
 If the idea proves unworkable, that is still a useful outcome. If parts of it are valuable, they may be worth developing independently.
+
+You can also find, in the appendices, the drafts of the specifications initially developed using Claude:
+    - [in French] (CLAUDE.fr.md)
+    - [in English](CLAUDE.en.md)
 --------------------------------------------------------------------------------------------------------------------------
 # Yggdrasil Archive
 
@@ -156,6 +160,10 @@ Les critiques précises sont les bienvenues. Les attaques personnelles et le har
 
 Consultez la [proposition en anglais](PROJECT_PROPOSAL.md)
 et la [proposition en français](PROJECT_PROPOSAL.fr.md).
+
+Vous pouvez trouver en annexes les ébauches de cahier des charges initialement élaboré sur Claude :
+    - [en français](CLAUDE.fr.md)
+    - [en anglais](CLAUDE.en.md)
 
 ## État actuel
 
