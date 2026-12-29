@@ -85,7 +85,7 @@ and [French proposal](PROJECT_PROPOSAL.fr.md).
 If the idea proves unworkable, that is still a useful outcome. If parts of it are valuable, they may be worth developing independently.
 
 For transparency, the repository also retains the original AI-assisted technical drafts. These are historical documents, not validated specifications, and some of their assumptions have since changed.
-You can also find, in the appendices, the drafts of the specifications initially developed using Claude:
+You can find the drafts of the specifications—initially developed using Claude—in the `initial-drafts` folder in the appendices:
     - [in French](CLAUDE.fr.md)
     - [in English](CLAUDE.en.md)
 --------------------------------------------------------------------------------------------------------------------------
@@ -170,6 +170,6 @@ Si le projet est irréaliste, le découvrir sera déjà utile. Si certaines idé
 
 Par souci de transparence, le dépôt conserve également les premières ébauches techniques rédigées avec l'aide d'une IA. Il s'agit de documents historiques, et non de spécifications validées ; certaines de leurs hypothèses ont depuis évolué.
 
-Vous pouvez trouver en annexes les ébauches de cahier des charges initialement élaboré sur Claude :
+Vous pouvez trouver en annexes les ébauches de cahier des charges initialement élaboré sur Claude dans le dossier initial-drafts:
     - [en français](CLAUDE.fr.md)
     - [en anglais](CLAUDE.en.md)
