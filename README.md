@@ -75,7 +75,8 @@ You do not need to agree with the proposal to contribute. Useful feedback includ
 
 Please be constructive and specific. Criticism is welcome; personal attacks and harassment are not.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [the product proposal](docs/PROJECT_PROPOSAL.md).
+See [English proposal](PROJECT_PROPOSAL.md)
+and [French proposal](PROJECT_PROPOSAL.fr.md).
 
 ## Current status
 
@@ -153,7 +154,8 @@ Il n'est pas nécessaire d'être d'accord avec la proposition. Les retours les p
 
 Les critiques précises sont les bienvenues. Les attaques personnelles et le harcèlement ne le sont pas.
 
-Voir [CONTRIBUTING.md](CONTRIBUTING.md) et [la proposition produit](docs/PROJECT_PROPOSAL.md).
+Consultez la [proposition en anglais](PROJECT_PROPOSAL.md)
+et la [proposition en français](PROJECT_PROPOSAL.fr.md).
 
 ## État actuel
 
