@@ -84,8 +84,9 @@ and [French proposal](PROJECT_PROPOSAL.fr.md).
 
 If the idea proves unworkable, that is still a useful outcome. If parts of it are valuable, they may be worth developing independently.
 
+For transparency, the repository also retains the original AI-assisted technical drafts. These are historical documents, not validated specifications, and some of their assumptions have since changed.
 You can also find, in the appendices, the drafts of the specifications initially developed using Claude:
-    - [in French] (CLAUDE.fr.md)
+    - [in French](CLAUDE.fr.md)
     - [in English](CLAUDE.en.md)
 --------------------------------------------------------------------------------------------------------------------------
 # Yggdrasil Archive
@@ -166,6 +167,8 @@ et la [proposition en français](PROJECT_PROPOSAL.fr.md).
 **Recherche de retours, de relectures et de regards critiques — pas d'annonce de lancement.**
 
 Si le projet est irréaliste, le découvrir sera déjà utile. Si certaines idées sont pertinentes, elles pourront peut-être être développées séparément.
+
+Par souci de transparence, le dépôt conserve également les premières ébauches techniques rédigées avec l'aide d'une IA. Il s'agit de documents historiques, et non de spécifications validées ; certaines de leurs hypothèses ont depuis évolué.
 
 Vous pouvez trouver en annexes les ébauches de cahier des charges initialement élaboré sur Claude :
     - [en français](CLAUDE.fr.md)
