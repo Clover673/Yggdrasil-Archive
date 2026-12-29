@@ -161,12 +161,12 @@ Les critiques précises sont les bienvenues. Les attaques personnelles et le har
 Consultez la [proposition en anglais](PROJECT_PROPOSAL.md)
 et la [proposition en français](PROJECT_PROPOSAL.fr.md).
 
-Vous pouvez trouver en annexes les ébauches de cahier des charges initialement élaboré sur Claude :
-    - [en français](CLAUDE.fr.md)
-    - [en anglais](CLAUDE.en.md)
-
 ## État actuel
 
 **Recherche de retours, de relectures et de regards critiques — pas d'annonce de lancement.**
 
 Si le projet est irréaliste, le découvrir sera déjà utile. Si certaines idées sont pertinentes, elles pourront peut-être être développées séparément.
+
+Vous pouvez trouver en annexes les ébauches de cahier des charges initialement élaboré sur Claude :
+    - [en français](CLAUDE.fr.md)
+    - [en anglais](CLAUDE.en.md)
