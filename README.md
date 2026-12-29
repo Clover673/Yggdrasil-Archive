@@ -52,7 +52,7 @@ This list is a discussion starting point, not a final technical specification. P
 This repository currently contains:
 - A non-technical product proposal.
 - An initial list of priorities and open questions.
-- Drafts for community feedback.
+- A bilingual project overview and an initial product proposal.
 
 It does **not** contain:
 - A functioning application.
