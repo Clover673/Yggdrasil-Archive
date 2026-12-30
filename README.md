@@ -84,10 +84,12 @@ and [French proposal](PROJECT_PROPOSAL.fr.md).
 
 If the idea proves unworkable, that is still a useful outcome. If parts of it are valuable, they may be worth developing independently.
 
-For transparency, the repository also retains the original AI-assisted technical drafts. These are historical documents, not validated specifications, and some of their assumptions have since changed.
-You can find the drafts of the specifications—initially developed using Claude—in the `initial-drafts` folder in the appendices:
- - [in frnch](CLAUDE.fr.md)
- - [in english](CLAUDE.en.md)
+## Historical drafts
+
+For transparency, the repository retains the original AI-assisted technical drafts. These are historical documents, not validated specifications, and some of their assumptions have since changed.
+
+- [French version](archive/initial-drafts/CLAUDE.fr.md)
+- [English version](archive/initial-drafts/CLAUDE.en.md)
 -------------------------------------------------------------------------------------------------------------------------
 # Yggdrasil Archive
 
@@ -168,8 +170,9 @@ et la [proposition en français](PROJECT_PROPOSAL.fr.md).
 
 Si le projet est irréaliste, le découvrir sera déjà utile. Si certaines idées sont pertinentes, elles pourront peut-être être développées séparément.
 
-Par souci de transparence, le dépôt conserve également les premières ébauches techniques rédigées avec l'aide d'une IA. Il s'agit de documents historiques, et non de spécifications validées ; certaines de leurs hypothèses ont depuis évolué.
+## Ébauches historiques
 
-Vous pouvez trouver en annexes les ébauches de cahier des charges initialement élaboré sur Claude dans le dossier initial-drafts:
-    - [en français](CLAUDE.fr.md)
-    - [en anglais](CLAUDE.en.md)
+Par souci de transparence, le dépôt conserve les premières ébauches techniques élaborées avec l'aide de Claude. Il s'agit de documents historiques, et non de spécifications validées. Certaines de leurs hypothèses ont depuis évolué.
+
+- [Version française](archive/initial-drafts/CLAUDE.fr.md)
+- [Version anglaise](archive/initial-drafts/CLAUDE.en.md)
