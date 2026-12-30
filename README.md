@@ -86,8 +86,8 @@ If the idea proves unworkable, that is still a useful outcome. If parts of it ar
 
 For transparency, the repository also retains the original AI-assisted technical drafts. These are historical documents, not validated specifications, and some of their assumptions have since changed.
 You can find the drafts of the specifications—initially developed using Claude—in the `initial-drafts` folder in the appendices:
-    - [In French](CLAUDE.fr.md)
-    - [In English](CLAUDE.en.md)
+ - [in frnch](CLAUDE.fr.md)
+ - [in english](CLAUDE.en.md)
 -------------------------------------------------------------------------------------------------------------------------
 # Yggdrasil Archive
 
