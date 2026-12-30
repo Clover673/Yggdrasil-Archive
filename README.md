@@ -50,9 +50,10 @@ This list is a discussion starting point, not a final technical specification. P
 ## What this repository is—and is not
 
 This repository currently contains:
-- A non-technical product proposal.
-- An initial list of priorities and open questions.
-- A bilingual project overview and an initial product proposal.
+- A bilingual project overview.
+- A product proposal in English and French.
+- A contribution guide for non-technical and technical contributors.
+- Historical technical drafts, clearly marked as non-normative.
 
 It does **not** contain:
 - A functioning application.
@@ -141,11 +142,12 @@ Un premier jalon pourrait inclure :
 
 Cette liste est une base de discussion, pas une spécification technique définitive. La confidentialité, la sécurité, les droits d'auteur et l'accessibilité doivent être étudiés dès le départ.
 
-## Ce dépôt contient — et ne contient pas
+## Ce dépôt contient
 
-Il contient une proposition produit non technique, des priorités initiales, des questions ouvertes et des textes destinés à recueillir des avis.
-
-Il ne contient pas d'application fonctionnelle, d'architecture validée, d'analyse juridique exhaustive, de calendrier financé ni d'équipe déjà constituée.
+- Une présentation bilingue du projet.
+- Une proposition de produit, en anglais et en français.
+- Un guide de contribution destiné aux contributeurs, qu’ils soient techniques ou non.
+- Des ébauches techniques historiques, clairement identifiées comme étant non normatives.
 
 Aucune technologie ne doit être considérée comme définitivement choisie avant une revue par des personnes qualifiées.
 
