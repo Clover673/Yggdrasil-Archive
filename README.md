@@ -89,8 +89,8 @@ If the idea proves unworkable, that is still a useful outcome. If parts of it ar
 
 For transparency, the repository retains the original AI-assisted technical drafts. These are historical documents, not validated specifications, and some of their assumptions have since changed.
 
-- [French version](initial-drafts/CLAUDE.fr.md)
-- [English version](initial-drafts/CLAUDE.en.md)
+- [French version](archive/initial-drafts/CLAUDE.fr.md)
+- [English version](archive/initial-drafts/CLAUDE.en.md)
 -------------------------------------------------------------------------------------------------------------------------
 # Yggdrasil Archive
 
@@ -176,5 +176,5 @@ Si le projet est irréaliste, le découvrir sera déjà utile. Si certaines idé
 
 Par souci de transparence, le dépôt conserve les premières ébauches techniques élaborées avec l'aide de Claude. Il s'agit de documents historiques, et non de spécifications validées. Certaines de leurs hypothèses ont depuis évolué.
 
-- [Version française](initial-drafts/CLAUDE.fr.md)
-- [Version anglaise](initial-drafts/CLAUDE.en.md)
+- [Version française](archive/initial-drafts/CLAUDE.fr.md)
+- [Version anglaise](archive/initial-drafts/CLAUDE.en.md)
