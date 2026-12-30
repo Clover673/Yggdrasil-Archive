@@ -88,8 +88,8 @@ If the idea proves unworkable, that is still a useful outcome. If parts of it ar
 
 For transparency, the repository retains the original AI-assisted technical drafts. These are historical documents, not validated specifications, and some of their assumptions have since changed.
 
-- [French version](archive/initial-drafts/CLAUDE.fr.md)
-- [English version](archive/initial-drafts/CLAUDE.en.md)
+- [French version](initial-drafts/CLAUDE.fr.md)
+- [English version](initial-drafts/CLAUDE.en.md)
 -------------------------------------------------------------------------------------------------------------------------
 # Yggdrasil Archive
 
